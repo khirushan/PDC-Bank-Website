@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDC Bank | Loan Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== Header ====== -->
+  <header>
+    <div class="logo">
+      <img src="assets/images/logo.png" alt="Bank Logo">
+      <h1>PDC Bank</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="calculator.html" class="active">Loan Calculator</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== Calculator Hero ====== -->
+  <section class="hero calculator-hero">
+    <div class="hero-text">
+      <h2>Loan Calculator</h2>
+      <p>Estimate your monthly loan repayments easily</p>
+    </div>
+  </section>
+
+  <!-- ====== Loan Calculator Form ====== -->
+  <section class="calculator-section">
+    <h2>Calculate Your Monthly EMI</h2>
+    <div class="calculator-container">
+      <div class="calculator-form">
+        <label for="amount">Loan Amount (Rs):</label>
+        <input type="number" id="amount" placeholder="Enter amount" required>
+
+        <label for="rate">Interest Rate (% per year):</label>
+        <input type="number" id="rate" placeholder="Enter rate" required>
+
+        <label for="years">Loan Period (years):</label>
+        <input type="number" id="years" placeholder="Enter years" required>
+
+        <button id="calculateBtn">Calculate</button>
+      </div>
+
+      <div class="calculator-result">
+        <h3>Result</h3>
+        <p id="emi">Monthly Payment: Rs. 0.00</p>
+        <p id="total">Total Payment: Rs. 0.00</p>
+        <p id="interest">Total Interest: Rs. 0.00</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    <p>&copy; 2025 Pramuka Dev. Cooperative Bank. All rights reserved.</p>
+  </footer>
+
+  <script src="js/calculator.js"></script>
+</body>
+</html>
